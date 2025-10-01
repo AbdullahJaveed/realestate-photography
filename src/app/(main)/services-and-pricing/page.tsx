@@ -10,8 +10,9 @@ const ServicesPage = ({ searchParams }: PageProps) => {
 
     return (
         <div>
-            <RealEstateBanner />
-            <OrderFormWrapper step={step} />
+            {/* <RealEstateBanner />
+            <OrderFormWrapper step={step} /> */}
+            Service And Pricing
         </div>
     );
 };
