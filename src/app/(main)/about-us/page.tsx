@@ -5,8 +5,9 @@ const AboutUs = () => {
 
     return (
         <div>
-            <AboutUsBanner />
-            <AboutFounder />
+            {/* <AboutUsBanner />
+            <AboutFounder /> */}
+        About
         </div>
     );
 };

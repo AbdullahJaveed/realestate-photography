@@ -13,8 +13,6 @@
 // };
 
 // export default SchedultePage;
-import BookOnlineBanner from "@/components/schedule-your-service/banner";
-import ScheduleService from "@/components/schedule-your-service/book-your-time";
 import { FormikProps } from "formik";
 import { FormValues } from "@/types/booking-type";
 
@@ -27,12 +25,13 @@ interface Props {
 const SchedultePage = ({ formik, onAutoBook, goToNextStep }: Props) => {
   return (
     <div>
-      <BookOnlineBanner />
+      {/* <BookOnlineBanner />
       <ScheduleService
         formik={formik}
         onAutoBook={onAutoBook}
         goToNextStep={goToNextStep}
-      />
+      /> */}
+      Booking
     </div>
   );
 };

@@ -5,8 +5,9 @@ const ContactUs = () => {
 
     return (
         <div>
-            <ContactBanner />
-            <ContactFormWrapper />
+            {/* <ContactBanner />
+            <ContactFormWrapper /> */}
+            Contact
         </div>
     );
 };

@@ -8,8 +8,9 @@ interface PageProps {
 const VirtualStaging = ({ searchParams }: PageProps) => {
   return (
     <div>
-      <VirtualStagingHero />
-      <GalleryPage searchParams={searchParams} />
+      {/* <VirtualStagingHero />
+      <GalleryPage searchParams={searchParams} /> */}
+      Virtual Staging
     </div>
   );
 };

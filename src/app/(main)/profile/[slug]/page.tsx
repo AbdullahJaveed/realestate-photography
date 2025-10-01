@@ -39,8 +39,8 @@ export default async function ProfilePage({ params }: PageProps) {
     
     return (
         <div className="p-6 text-black">
-            <h1 className="text-2xl font-semibold">Welcome, {actualSlug}</h1>
-            <p>Your email: {decoded.email}</p>
+            {/* <h1 className="text-2xl font-semibold">Welcome, {actualSlug}</h1>
+            <p>Your email: {decoded.email}</p> */}
         </div>
     );
 }
